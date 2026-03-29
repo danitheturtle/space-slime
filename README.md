@@ -1,3 +1,8 @@
-# space-slime
+# Space Slime
+Made for the 2018 GMTK game jam using godot!
 
-View this game on Itch.io here: https://itch.io/jam/gmtk-2018/rate/300602
+Play this game in your browser on Itch.io: https://danitheturtle.itch.io/spaceslime
+
+#### Showcase
+![Starting area](assets/start_area.png)
+![Mid jump](assets/mid_jump.png)
